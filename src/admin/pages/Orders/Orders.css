@@ -1,0 +1,58 @@
+.admin-app .orders-admin-container {
+  padding: 24px;
+}
+
+.admin-app .order-detail__status {
+  margin-bottom: 20px;
+}
+
+.admin-app .order-detail__status label {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--text-secondary);
+  font-size: 14px;
+}
+
+.admin-app .order-detail__status select {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--text);
+  font-size: 14px;
+}
+
+.admin-app .order-detail__items {
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  padding: 14px 0;
+  margin-bottom: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.admin-app .order-detail__item {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  color: var(--text);
+}
+
+.admin-app .order-detail__info p {
+  margin: 0 0 8px;
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+.admin-app .order-detail__info strong {
+  color: var(--text);
+}
+
+.admin-app .order-detail__total {
+  font-size: 16px !important;
+  margin-top: 12px !important;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+}

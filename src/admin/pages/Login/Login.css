@@ -1,0 +1,163 @@
+.admin-app .glass-panel {
+    background: rgba(35, 35, 45, 0.6);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+}
+
+.admin-app .login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #0F0F12;
+    background-image: radial-gradient(circle at top right, rgba(168, 85, 247, 0.15), transparent 40%),
+                      radial-gradient(circle at bottom left, rgba(34, 211, 238, 0.1), transparent 40%);
+}
+
+.admin-app .login-box {
+    width: 100%;
+    max-width: 420px;
+    padding: 3rem 2.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.admin-app .login-box::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(255,77,157,0.1) 0%, transparent 50%);
+    pointer-events: none;
+}
+
+.admin-app .logo-container {
+    text-align: center;
+    margin-bottom: 2.5rem;
+    position: relative;
+}
+
+.admin-app .logo-text {
+    font-size: 2.8rem;
+    font-weight: 800;
+    margin: 0;
+    background: linear-gradient(to right, #A855F7, #FF4D9D, #22D3EE);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    letter-spacing: 2px;
+}
+
+.admin-app .subtitle {
+    color: #22D3EE;
+    font-size: 0.95rem;
+    margin-top: 0.5rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    font-weight: 500;
+}
+
+.admin-app .login-form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    position: relative;
+}
+
+.admin-app .input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+}
+
+.admin-app .input-group label {
+    color: #ccc;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.admin-app .input-group input {
+    background: rgba(0, 0, 0, 0.25);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 0.85rem 1rem;
+    border-radius: 8px;
+    color: #fff;
+    font-size: 1rem;
+    outline: none;
+    transition: all 0.3s;
+}
+
+.admin-app .input-group input:focus {
+    border-color: #A855F7;
+    box-shadow: 0 0 0 2px rgba(168, 85, 247, 0.2);
+    background: rgba(0, 0, 0, 0.4);
+}
+
+.admin-app .login-btn {
+    margin-top: 1rem;
+    background: linear-gradient(45deg, #A855F7, #22D3EE);
+    color: white;
+    border: none;
+    padding: 1rem;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s;
+    box-shadow: 0 4px 15px rgba(168, 85, 247, 0.3);
+}
+
+.admin-app .login-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(34, 211, 238, 0.5);
+}
+
+.admin-app .login-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.admin-app .login-error {
+    width: 100%;
+    background: rgba(239, 68, 68, 0.12);
+    border: 1px solid rgba(239, 68, 68, 0.35);
+    color: #FCA5A5;
+    padding: 0.75rem 1rem;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    text-align: center;
+}
+
+.admin-app .password-field {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.admin-app .password-field input {
+    width: 100%;
+    padding-right: 2.75rem;
+}
+
+.admin-app .password-toggle {
+    position: absolute;
+    right: 0.75rem;
+    background: none;
+    border: none;
+    color: #999;
+    display: flex;
+    padding: 0;
+}
+
+.admin-app .password-toggle:hover {
+    color: #fff;
+}

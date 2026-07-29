@@ -1,0 +1,95 @@
+@keyframes adminShimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.admin-app .skeleton-table,
+.admin-app .skeleton-chart,
+.admin-app .skeleton-form,
+.admin-app .skeleton-card {
+  width: 100%;
+}
+
+.admin-app .skeleton-row,
+.admin-app .skeleton-chart,
+.admin-app .skeleton-input,
+.admin-app .skeleton-button,
+.admin-app .skeleton-avatar,
+.admin-app .skeleton-line {
+  background: linear-gradient(90deg, var(--surface) 25%, var(--card) 50%, var(--surface) 75%);
+  background-size: 200% 100%;
+  animation: adminShimmer 1.5s infinite;
+  border-radius: var(--radius-sm);
+}
+
+.admin-app .skeleton-table {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.admin-app .skeleton-row {
+  height: 40px;
+}
+
+.admin-app .skeleton-row.header {
+  height: 50px;
+  margin-bottom: 10px;
+}
+
+.admin-app .skeleton-chart {
+  height: 300px;
+  border-radius: var(--radius-md);
+}
+
+.admin-app .skeleton-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.admin-app .skeleton-input {
+  height: 45px;
+}
+
+.admin-app .skeleton-button {
+  height: 45px;
+  width: 150px;
+  align-self: flex-end;
+}
+
+.admin-app .skeleton-card {
+  display: flex;
+  gap: 15px;
+  padding: 20px;
+  background: var(--surface);
+  border-radius: var(--radius-md);
+}
+
+.admin-app .skeleton-avatar {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+}
+
+.admin-app .skeleton-lines {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 10px;
+}
+
+.admin-app .skeleton-line {
+  height: 15px;
+  width: 100%;
+}
+
+.admin-app .skeleton-line.title {
+  width: 60%;
+  height: 20px;
+}

@@ -1,0 +1,27 @@
+.admin-app .empty-state-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 20px;
+  text-align: center;
+  color: var(--text-secondary);
+}
+
+.admin-app .empty-icon {
+  font-size: 64px;
+  margin-bottom: 20px;
+  opacity: 0.5;
+}
+
+.admin-app .empty-state-container h3 {
+  color: var(--text);
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.admin-app .empty-state-container p {
+  max-width: 400px;
+  margin-bottom: 25px;
+  line-height: 1.5;
+}

@@ -1,0 +1,58 @@
+.admin-app .barcode-label {
+  width: 200px;
+  height: 100px;
+  background: white;
+  color: black;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  border-radius: 4px;
+}
+
+.admin-app .barcode-label .brand {
+  font-weight: bold;
+  font-size: 12px;
+}
+
+.admin-app .barcode-label .product-name {
+  font-size: 10px;
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  width: 100%;
+}
+
+.admin-app .barcode-label .product-price {
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.admin-app .barcode-label .barcode-image-placeholder {
+  font-family: monospace;
+  font-size: 24px;
+  letter-spacing: -2px;
+  line-height: 1;
+}
+
+.admin-app .barcode-label .barcode-number {
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+@media print {
+.admin-app body * {
+    visibility: hidden;
+  }
+.admin-app .barcode-label,
+.admin-app .barcode-label * {
+    visibility: visible;
+  }
+.admin-app .barcode-label {
+    position: absolute;
+    left: 0;
+    top: 0;
+  }
+}

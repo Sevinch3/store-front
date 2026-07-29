@@ -1,0 +1,308 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+/*
+ * Admin panel theme — deliberately scoped to `.admin-app` instead of `:root`.
+ * The admin dashboard keeps its own dark "neon" visual language (distinct from
+ * the customer storefront), but every variable and rule below only applies
+ * inside the .admin-app subtree so it can never leak into / clash with the
+ * customer site's design system when both live in the same bundle.
+ */
+.admin-app {
+  --bg: #0F0F12;
+  --surface: #1A1A22;
+  --card: #23232D;
+  --card-hover: #2A2A38;
+  --text: #F5F5F5;
+  --text-secondary: #B8B8C2;
+  --text-muted: #6B6B80;
+  --border: #2E2E3A;
+  --border-light: #252530;
+  --neon-violet: #A855F7;
+  --neon-cyan: #22D3EE;
+  --neon-pink: #FF4D9D;
+  --success: #10B981;
+  --warning: #F59E0B;
+  --error: #EF4444;
+
+  --font-primary: 'Inter', sans-serif;
+  --font-display: 'Space Grotesk', sans-serif;
+
+  --sidebar-width: 260px;
+  --navbar-height: 64px;
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+
+  --shadow-card: 0 4px 20px rgba(0,0,0,0.4);
+  --shadow-neon: 0 0 20px rgba(168, 85, 247, 0.3);
+
+  --transition: 250ms ease;
+
+  /* was on `body` — moved here since body is shared with the customer site */
+  font-family: var(--font-primary);
+  background-color: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+}
+
+.admin-app h1, .admin-app h2, .admin-app h3,
+.admin-app h4, .admin-app h5, .admin-app h6 {
+  font-family: var(--font-display);
+  font-weight: 600;
+}
+
+.admin-app a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.admin-app button {
+  cursor: pointer;
+  font-family: var(--font-primary);
+  border: none;
+  outline: none;
+}
+
+.admin-app input,
+.admin-app select,
+.admin-app textarea {
+  font-family: var(--font-primary);
+  outline: none;
+}
+
+.admin-app .glass-panel {
+  background: rgba(26, 26, 34, 0.7);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--border);
+}
+
+.admin-app .neon-text-violet {
+  text-shadow: 0 0 10px rgba(168, 85, 247, 0.5);
+  color: var(--neon-violet);
+}
+
+.admin-app .neon-text-cyan {
+  text-shadow: 0 0 10px rgba(34, 211, 238, 0.5);
+  color: var(--neon-cyan);
+}
+
+.admin-app .layout-container {
+  display: flex;
+  min-height: 100vh;
+}
+
+.admin-app .main-content {
+  flex: 1;
+  margin-left: var(--sidebar-width);
+  transition: margin-left var(--transition);
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.admin-app .main-content.collapsed {
+  margin-left: 70px;
+}
+
+.admin-app .page-content {
+  padding: 24px;
+  margin-top: var(--navbar-height);
+  min-height: calc(100vh - var(--navbar-height));
+}
+
+/* Custom scrollbar — only within the admin panel */
+.admin-app ::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.admin-app ::-webkit-scrollbar-track {
+  background: var(--bg);
+}
+
+.admin-app ::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 4px;
+}
+
+.admin-app ::-webkit-scrollbar-thumb:hover {
+  background: var(--border-light);
+}
+
+.admin-app.admin-boot-loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+.admin-boot-spinner {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 3px solid var(--border);
+  border-top-color: var(--neon-violet);
+  animation: adminSpin 0.8s linear infinite;
+}
+
+@keyframes adminSpin {
+  to { transform: rotate(360deg); }
+}
+
+/* ─── Barcha admin modal formalarida ishlatiladigan umumiy uslub ────── */
+.admin-app .crud-form .form-group {
+  margin-bottom: 18px;
+}
+
+.admin-app .crud-form .form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.admin-app .crud-form label {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--text-secondary);
+  font-size: 14px;
+}
+
+.admin-app .crud-form input,
+.admin-app .crud-form select,
+.admin-app .crud-form textarea {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--text);
+  font-size: 14px;
+  font-family: inherit;
+}
+
+.admin-app .crud-form textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+.admin-app .crud-form input:focus,
+.admin-app .crud-form select:focus,
+.admin-app .crud-form textarea:focus {
+  outline: none;
+  border-color: var(--neon-cyan);
+}
+
+.admin-app .crud-form .checkbox-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.admin-app .crud-form .checkbox-row input {
+  width: auto;
+}
+
+.admin-app .form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.admin-app .form-error {
+  background: rgba(239, 68, 68, 0.12);
+  border: 1px solid rgba(239, 68, 68, 0.35);
+  color: #FCA5A5;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  margin-bottom: 16px;
+}
+
+.admin-app .btn-secondary {
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: 600;
+  background: var(--card-hover);
+  color: var(--text);
+  border: 1px solid var(--border);
+  transition: all 0.2s;
+}
+
+.admin-app .btn-secondary:hover {
+  background: var(--border);
+}
+
+.admin-app .btn-danger {
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: 600;
+  background: rgba(239, 68, 68, 0.15);
+  color: #FCA5A5;
+  border: 1px solid rgba(239, 68, 68, 0.35);
+  transition: all 0.2s;
+}
+
+.admin-app .btn-danger:hover {
+  background: rgba(239, 68, 68, 0.3);
+}
+
+.admin-app .table-thumb {
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  object-fit: cover;
+  background: var(--card-hover);
+}
+
+.admin-app .status-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.admin-app .status-chip.on {
+  background: rgba(16, 185, 129, 0.15);
+  color: #10B981;
+}
+
+.admin-app .status-chip.off {
+  background: rgba(107, 107, 128, 0.2);
+  color: var(--text-muted);
+}
+
+.admin-app .page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.admin-app .page-header h1 {
+  font-size: 28px;
+  font-weight: 600;
+  margin: 0 0 8px 0;
+  background: linear-gradient(90deg, #A855F7, #22D3EE);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.admin-app .page-header p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 14px;
+}
+
+.admin-app .content-panel {
+  padding: 20px;
+  border-radius: 12px;
+}

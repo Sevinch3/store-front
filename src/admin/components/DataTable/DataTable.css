@@ -1,0 +1,148 @@
+.admin-app .datatable-container {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  padding: 20px;
+}
+
+.admin-app .table-header-actions {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.admin-app .table-search-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.admin-app .table-search-icon {
+  position: absolute;
+  left: 12px;
+  color: var(--text-muted);
+  pointer-events: none;
+}
+
+.admin-app .table-search {
+  background: rgba(0,0,0,0.3);
+  border: 1px solid var(--border);
+  padding: 10px 15px 10px 38px;
+  border-radius: var(--radius-md);
+  color: var(--text);
+  width: 300px;
+}
+
+.admin-app .table-search:focus {
+  border-color: var(--neon-violet);
+  box-shadow: 0 0 10px rgba(168, 85, 247, 0.2);
+}
+
+.admin-app .btn-primary {
+  background: linear-gradient(135deg, var(--neon-violet), #7C3AED);
+  color: white;
+  padding: 10px 20px;
+  border-radius: var(--radius-md);
+  font-weight: 600;
+  transition: all 0.3s;
+  box-shadow: 0 4px 15px rgba(168, 85, 247, 0.4);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+}
+
+.admin-app .btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(168, 85, 247, 0.6);
+}
+
+.admin-app .table-skel-bar {
+  height: 18px;
+  border-radius: var(--radius-sm);
+  background: linear-gradient(90deg, var(--card) 25%, var(--card-hover) 50%, var(--card) 75%);
+  background-size: 200% 100%;
+  animation: tableShimmer 1.5s infinite;
+}
+
+@keyframes tableShimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+.admin-app .table-responsive {
+  overflow-x: auto;
+}
+
+.admin-app .data-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.admin-app .data-table th {
+  text-align: left;
+  padding: 15px;
+  color: var(--text-secondary);
+  font-weight: 600;
+  border-bottom: 1px solid var(--border);
+  white-space: nowrap;
+}
+
+.admin-app .data-table td {
+  padding: 15px;
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+  color: var(--text);
+}
+
+.admin-app .data-table tbody tr {
+  transition: all 0.2s;
+}
+
+.admin-app .data-table tbody tr:hover {
+  background: rgba(255,255,255,0.03);
+  box-shadow: inset 4px 0 0 var(--neon-violet);
+}
+
+.admin-app .empty-state {
+  text-align: center;
+  padding: 40px !important;
+  color: var(--text-muted);
+}
+
+.admin-app td.empty-state {
+  display: table-cell;
+}
+
+.admin-app td.empty-state > svg {
+  display: block;
+  margin: 0 auto 10px;
+  opacity: 0.5;
+}
+
+.admin-app .actions-cell {
+  display: flex;
+  gap: 10px;
+}
+
+.admin-app .action-btn {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid transparent;
+  width: 32px;
+  height: 32px;
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+}
+
+.admin-app .action-btn.edit:hover {
+  border-color: var(--neon-cyan);
+  background: rgba(34, 211, 238, 0.1);
+  box-shadow: 0 0 10px rgba(34, 211, 238, 0.3);
+}
+
+.admin-app .action-btn.delete:hover {
+  border-color: var(--neon-pink);
+  background: rgba(255, 77, 157, 0.1);
+  box-shadow: 0 0 10px rgba(255, 77, 157, 0.3);
+}

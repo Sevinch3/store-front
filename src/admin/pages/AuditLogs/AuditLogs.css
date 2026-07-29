@@ -1,0 +1,44 @@
+.admin-app .glass-panel {
+    background: rgba(35, 35, 45, 0.6);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+}
+
+.admin-app .audit-logs-page {
+    padding: 2rem;
+    color: #fff;
+    background: #0F0F12;
+    min-height: 100vh;
+}
+
+.admin-app .page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+.admin-app .page-header h1 {
+    font-size: 2rem;
+    color: #fff;
+    margin: 0;
+    text-shadow: 0 0 10px rgba(168, 85, 247, 0.3);
+}
+
+.admin-app .table-container {
+    padding: 1.5rem;
+    overflow-x: auto;
+}
+
+.admin-app .log-action {
+    color: #FF4D9D;
+    font-weight: 500;
+}
+
+.admin-app .log-user {
+    color: #22D3EE;
+    font-weight: 500;
+}

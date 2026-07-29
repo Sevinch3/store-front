@@ -1,0 +1,87 @@
+.admin-app .glass-panel {
+    background: rgba(35, 35, 45, 0.6);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+}
+
+.admin-app .reports-page {
+    padding: 2rem;
+    color: #fff;
+    background: #0F0F12;
+    min-height: 100vh;
+}
+
+.admin-app .page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+.admin-app .page-header h1 {
+    font-size: 2rem;
+    color: #fff;
+    margin: 0;
+    text-shadow: 0 0 10px rgba(168, 85, 247, 0.3);
+}
+
+.admin-app .btn-primary {
+    background: linear-gradient(45deg, #A855F7, #FF4D9D);
+    color: white;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(168, 85, 247, 0.4);
+}
+
+.admin-app .btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(255, 77, 157, 0.6);
+}
+
+.admin-app .reports-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.admin-app .metric-card {
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+}
+
+.admin-app .metric-card h3 {
+    font-size: 1rem;
+    color: #aaa;
+    margin: 0 0 1rem 0;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.admin-app .metric-value {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin: 0;
+}
+
+.admin-app .neon-cyan { color: #22D3EE; text-shadow: 0 0 15px rgba(34, 211, 238, 0.5); }
+.admin-app .neon-violet { color: #A855F7; text-shadow: 0 0 15px rgba(168, 85, 247, 0.5); }
+.admin-app .neon-pink { color: #FF4D9D; text-shadow: 0 0 15px rgba(255, 77, 157, 0.5); }
+
+.admin-app .chart-container {
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #888;
+    font-style: italic;
+    font-size: 1.2rem;
+}

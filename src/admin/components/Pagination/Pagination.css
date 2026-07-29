@@ -1,0 +1,39 @@
+.admin-app .pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  margin-top: 20px;
+}
+
+.admin-app .page-btn {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--text);
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-sm);
+  transition: all 0.2s;
+  font-weight: 500;
+}
+
+.admin-app .page-btn:hover:not(:disabled) {
+  border-color: var(--neon-violet);
+  color: var(--neon-violet);
+  box-shadow: 0 0 10px rgba(168, 85, 247, 0.2);
+}
+
+.admin-app .page-btn.active {
+  background: var(--neon-violet);
+  color: white;
+  border-color: var(--neon-violet);
+  box-shadow: 0 0 15px rgba(168, 85, 247, 0.4);
+}
+
+.admin-app .page-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

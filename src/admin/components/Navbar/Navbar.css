@@ -1,0 +1,153 @@
+.admin-app .navbar {
+  height: var(--navbar-height);
+  position: fixed;
+  top: 0;
+  right: 0;
+  left: var(--sidebar-width);
+  z-index: 90;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 24px;
+  transition: left var(--transition);
+}
+
+.admin-app .main-content.collapsed .navbar {
+  left: 70px;
+}
+
+.admin-app .navbar-left,
+.admin-app .navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.admin-app .hamburger {
+  background: transparent;
+  color: var(--text);
+  font-size: 24px;
+  transition: color 0.2s;
+}
+
+.admin-app .hamburger:hover {
+  color: var(--neon-cyan);
+}
+
+.admin-app .search-box {
+  display: flex;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.3);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 8px 16px;
+  width: 300px;
+  transition: all 0.3s ease;
+}
+
+.admin-app .search-box:focus-within {
+  border-color: var(--neon-cyan);
+  box-shadow: 0 0 10px rgba(34, 211, 238, 0.2);
+}
+
+.admin-app .search-icon {
+  margin-right: 10px;
+  font-size: 14px;
+}
+
+.admin-app .search-box input {
+  background: transparent;
+  border: none;
+  color: var(--text);
+  width: 100%;
+}
+
+.admin-app .notification-btn {
+  background: transparent;
+  color: var(--text);
+  font-size: 20px;
+  position: relative;
+}
+
+.admin-app .notification-btn .badge {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  background: var(--neon-pink);
+  color: white;
+  font-size: 10px;
+  font-weight: bold;
+  padding: 2px 6px;
+  border-radius: 10px;
+  box-shadow: 0 0 8px rgba(255, 77, 157, 0.6);
+}
+
+.admin-app .profile-dropdown {
+  position: relative;
+}
+
+.admin-app .profile-trigger {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  padding: 6px 12px;
+  border-radius: var(--radius-md);
+  transition: background 0.2s;
+}
+
+.admin-app .profile-trigger:hover {
+  background: rgba(255,255,255,0.05);
+}
+
+.admin-app .avatar-small {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--neon-cyan);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 14px;
+  box-shadow: 0 0 10px rgba(34, 211, 238, 0.4);
+}
+
+.admin-app .arrow {
+  font-size: 10px;
+  color: var(--text-muted);
+}
+
+.admin-app .dropdown-menu {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  margin-top: 10px;
+  min-width: 200px;
+  border-radius: var(--radius-md);
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.admin-app .dropdown-menu button {
+  background: transparent;
+  color: var(--text);
+  text-align: left;
+  padding: 10px 15px;
+  border-radius: var(--radius-sm);
+  transition: all 0.2s;
+}
+
+.admin-app .dropdown-menu button:hover {
+  background: rgba(255,255,255,0.1);
+}
+
+.admin-app .dropdown-menu button.text-error {
+  color: var(--neon-pink);
+}
+
+.admin-app .dropdown-menu button.text-error:hover {
+  background: rgba(255, 77, 157, 0.1);
+}
